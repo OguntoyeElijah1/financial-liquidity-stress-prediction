@@ -1,0 +1,55 @@
+# Keep private data and generated artifacts outside this repository.
+*.csv
+*.parquet
+*.feather
+*.npz
+*.npy
+*.joblib
+*.pkl
+*.pickle
+*.db
+*.sqlite
+*.docx
+*.zip
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+processed_data/
+predictions/
+checkpoints/
+metadata/
+# Only documentation in these directories.
+data/*
+!data/README.md
+models/*
+!models/README.md
+
+# Explicit aggregate report allowlist (review before committing)
+!reports/evaluation/phase10_final_model_scorecard.csv
+!reports/evaluation/phase10_final_statistical_uncertainty.csv
+!reports/evaluation/phase10_final_robustness_evidence.csv
+!reports/evaluation/phase10_final_scientific_findings.csv
+!reports/evaluation/phase10_final_methodological_limitations.csv
+!reports/explainability/phase10_step3_global_source_importance.csv
+!reports/explainability/phase10_step3_feature_group_importance.csv
+!reports/explainability/phase10_step3_principal_explainability_findings.csv
+!reports/external/phase11_final_external_prediction_scorecard.csv
+!reports/external/phase11_step2_prediction_distribution.csv
+!reports/external/phase11_step2_prediction_shift.csv
+!reports/external/phase11_step2_model_agreement.csv
+!reports/external/phase11_step2_probability_agreement.csv
+!reports/external/phase11_step2_high_risk_ranking_comparison.csv
+!reports/external/phase11_step2_probability_endpoints.csv
+!reports/scientific/phase12_step1_research_evidence_register.csv
+!reports/scientific/phase12_step1_scientific_claim_register.csv
+!reports/scientific/phase12_step2_research_conclusions.csv
+!reports/scientific/phase12_step2_financial_implications.csv
+!reports/scientific/phase12_final_recommendation_register.csv
+!reports/scientific/phase12_final_future_research_roadmap.csv
+
+# Private integration audit register
+docs/private_staging_verification.json
