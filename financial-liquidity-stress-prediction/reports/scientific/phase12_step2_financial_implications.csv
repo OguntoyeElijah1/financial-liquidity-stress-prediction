@@ -1,0 +1,9 @@
+implication_id,financial_dimension,potential_implication,outstanding_limitation,required_safeguard,operationally_validated,deployment_approved
+FI01,Financial early-warning research,Potential identification of elevated financial risk,Prospective labeled validation required,Supportive assessment rather than punitive action,False,False
+FI02,Financial wellness support,Potential prioritization of voluntary assistance,Customer welfare and intervention effectiveness unverified,Informed participation and meaningful human oversight,False,False
+FI03,Transaction behaviour monitoring,Balance and transaction dynamics provide predictive signals,Prediction-time availability and measurement validity unresolved,Verify financial measurements and observation windows,False,False
+FI04,Resource allocation,Risk rankings could inform research on support prioritization,Institutional capacity and intervention costs unavailable,Evaluate resource requirements before operational adoption,False,False
+FI05,False-positive consequences,Unnecessary interventions and risk misclassification,Substantial holdout false-positive counts established,Require verification before consequential financial decisions,False,False
+FI06,False-negative consequences,Potential missed opportunities for financial assistance,Some observed stress cases remain undetected,Assess detection policies and alternative support mechanisms,False,False
+FI07,Financial fairness,Potential unequal consequences across customer groups,Demographic and intersectional fairness not established,Independent fairness and customer-impact assessment,False,False
+FI08,Data governance and privacy,Financial information and individual risk scores are sensitive,Publication authorization and operational governance unverified,Restrict individual-level records and verify data-sharing rights,False,False

@@ -1,0 +1,20 @@
+limitation,status,implication
+Source-level target leakage,Unresolved,Exact target construction and prediction-time availability of source variables are unverified.
+M4-M3 temporal dependence,Substantial sensitivity established,Both selected models retain boundary-spanning information. Feature exclusion does not independently establish leakage.
+Financial measurement reliability,Partially mitigated,The primary conservative model excludes questionable financial representations; the expanded benchmark retains them.
+ARPU and activity observation windows,Mitigated through neutralization,Both variables are replaced with constants but their source definitions remain unverified.
+Customer-level independence,Unverified,Unique snapshot IDs do not establish independence of underlying customers.
+Chronological independence,Unverified,Row-stratified validation does not constitute chronological prospective validation.
+Hyperparameter selection optimism,Acknowledged,Model optimization reused fixed development folds without nested validation.
+Calibration selection optimism,Acknowledged,Calibration assessment reused OOF predictions from overlapping base-model training partitions.
+Calibration transfer,Assessed on protected holdout,"The frozen isotonic mapping improved ECE and marginally improved Brier score, but reduced AP and slightly worsened log loss. Prospective calibration remains unverified."
+Threshold selection optimism,Within-dataset holdout assessment completed,Frozen F2 thresholds were evaluated without holdout adjustment. Operational utility and future-population transfer remain unverified.
+Financial intervention costs,Unavailable,The selected F2 policy is not an established economic utility or intervention cost function.
+LightGBM feature-name warning,Resolved for tested inference workflow,Named and unnamed predictions matched exactly on 1000 development verification observations. Historical warnings remain documented.
+Constant feature neutralization,Acknowledged,Neutralized columns remain physically present and can affect feature subsampling.
+Imbalance treatment,Limited exploration,Random oversampling and boosted-model class weighting were not evaluated on real development data during the selected boosting search.
+Fairness and operational suitability,Not established,"Predictive performance alone does not establish fairness, intervention suitability or readiness for financial deployment."
+Bootstrap independence assumption,Conditional uncertainty estimates,Intervals assume independent observations within classes and condition on the fitted models and observed class counts.
+SHAP causal interpretation,Causality not established,SHAP contributions explain fitted-model behaviour rather than causal financial relationships.
+Engineered boundary dependence,Not independently isolated,"Engineered features incorporate temporal measurements, including boundary months. Original boundary SHAP shares do not capture the complete influence of this information."
+External predictive accuracy,Not measurable without external labels,The external test dataset is unlabeled. Prediction generation does not establish external accuracy or prospective validity.

@@ -1,0 +1,31 @@
+evidence_id,research_dimension,indicator,observed_value,unit,source_phase
+E01,Dataset,Labeled observations,40000,Observations,Phases 1-2
+E02,Dataset,External observations,30000,Observations,Phase 11
+E03,Dataset,Original predictors,182,Predictors,Phase 2
+E04,Dataset,Observed labeled stress prevalence,0.14999999999999999,Proportion,Phase 2
+E05,Financial measurement,Financial consistency rule violations,590185,Violations,Phase 3
+E06,Feature engineering,Engineered representations,188,Predictors,Phase 5
+E07,Model development,Completed model experiments,60,Experiments,Phases 7-9
+E08,Model development,Cross-validation fold evaluations,300,Evaluations,Phases 7-9
+E09,Model development,Historical OOF prediction records,1920000,Prediction records,Phases 7-9
+E10,Final evaluation,Primary holdout AP,0.6193481638989552,Score,Phase 10.2
+E11,Final evaluation,Secondary holdout AP,0.6622417543156045,Score,Phase 10.2
+E12,Final evaluation,Primary holdout ROC-AUC,0.87830778186274505,Score,Phase 10.2
+E13,Final evaluation,Secondary holdout ROC-AUC,0.89866262254901963,Score,Phase 10.2
+E14,Stress detection,Primary holdout recall,0.80083333333333329,Proportion,Phase 10.2
+E15,Stress detection,Secondary holdout recall,0.8175,Proportion,Phase 10.2
+E16,Stress detection,Primary holdout false positives,1468,Observations,Phase 10.2
+E17,Stress detection,Secondary holdout false positives,1272,Observations,Phase 10.2
+E18,Explainability,Numerical SHAP contributions,561000,Contributions,Phase 10.3
+E19,Explainability,Primary engineered SHAP importance,88.407334834248232,Percentage,Phase 10.3
+E20,Explainability,Secondary engineered SHAP importance,73.755874289693423,Percentage,Phase 10.3
+E21,External predictions,Primary predicted stress observations,9236,Observations,Phase 11
+E22,External predictions,Secondary predicted stress observations,8758,Observations,Phase 11
+E23,External prediction stability,Primary holdout-external PSI,0.0015137583145874204,Score,Phase 11.2
+E24,External prediction stability,Secondary holdout-external PSI,0.0011720787103916266,Score,Phase 11.2
+E25,External model agreement,Classification agreement rate,0.90620000000000001,Proportion,Phase 11.2
+E26,External model agreement,Cohen's kappa,0.77669161104078155,Score,Phase 11.2
+E27,External model agreement,Pearson probability correlation,0.91491921450393243,Correlation,Phase 11.2
+E28,External model agreement,Spearman probability correlation,0.9121487117559991,Correlation,Phase 11.2
+E29,Reproducibility,Verified final prediction exports,4,Files,Phase 11.3
+E30,Reproducibility,Combined Phase 10 and 11 deliverables,77,Artifacts,Phases 10-11

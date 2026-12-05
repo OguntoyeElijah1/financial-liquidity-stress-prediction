@@ -1,0 +1,7 @@
+experiment_id,reference_partition,comparison_partition,comparison_role,reference_observations,comparison_observations,prediction_psi,psi_interpretation,ks_statistic,mean_probability_change,median_probability_change,positive_rate_change_pp,same_final_fitted_models,external_accuracy_established
+ROB_C_R1,Protected holdout,External test,Primary comparison,8000,30000,0.0015137583145874204,Limited,0.011691666666666656,0.0055252267277799416,0.0013458970934152603,0.42416666666666991,True,False
+ROB_C_R1,Development OOF,External test,Supplementary comparison,32000,30000,0.00038537043651165468,Limited,0.0052979166666666799,0.0014092980086759521,0.00016552582383155823,0.25854166666666734,False,False
+ROB_C_R1,Development OOF,Protected holdout,Supplementary comparison,32000,8000,0.0012308205480053198,Limited,0.010156249999999978,-0.0041159287191039895,-0.0011803712695837021,-0.16562500000000258,False,False
+ROB_D_R1,Protected holdout,External test,Primary comparison,8000,30000,0.0011720787103916266,Limited,0.01239166666666669,0.0062459199456060266,0.00072996839165993116,1.0308333333333308,True,False
+ROB_D_R1,Development OOF,External test,Supplementary comparison,32000,30000,0.0051420477206789014,Limited,0.084841666666666676,0.0043410352331924029,-0.00077839325151153604,1.2120833333333303,False,False
+ROB_D_R1,Development OOF,Protected holdout,Supplementary comparison,32000,8000,0.0061197453859087956,Limited,0.084875000000000006,-0.0019048847124136237,-0.0015083616431714672,0.18124999999999947,False,False

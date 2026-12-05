@@ -1,0 +1,13 @@
+experiment_id,feature_group,source_predictors,summed_mean_absolute_shap,importance_share_pct
+ROB_C_R1,Engineered features,118,3.6796790250901239,88.407334834248232
+ROB_C_R1,Neutralized predictors,2,0,0
+ROB_C_R1,Original boundary months M4-M3,16,0.23098755559935308,5.5496672484677871
+ROB_C_R1,Original earlier months M6-M5,16,0.12649824739136967,3.0392251163266821
+ROB_C_R1,Original recent months M2-M1,16,0.11297595546594312,2.7143408582633435
+ROB_C_R1,Other original predictors,6,0.012046700092461834,0.28943194269395756
+ROB_D_R1,Engineered features,181,4.687674338301032,73.755874289693423
+ROB_D_R1,Neutralized predictors,2,0,0
+ROB_D_R1,Original boundary months M4-M3,58,0.60702491717864138,9.5509308563372084
+ROB_D_R1,Original earlier months M6-M5,58,0.44110626631483713,6.9403665823988563
+ROB_D_R1,Original recent months M2-M1,58,0.59601486530122239,9.3776986854163447
+ROB_D_R1,Other original predictors,6,0.023841969897143784,0.37512958615417058

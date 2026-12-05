@@ -1,0 +1,4 @@
+top_fraction,top_observations_per_model,shared_top_ranked_observations,top_rank_overlap_rate,top_rank_jaccard,primary_cutoff_probability,secondary_cutoff_probability,primary_observations_tied_at_cutoff,secondary_observations_tied_at_cutoff,primary_cutoff_ties_excluded,secondary_cutoff_ties_excluded,tie_breaking_policy,threshold_modified
+0.050000000000000003,1500,1118,0.74533333333333329,0.59404888416578105,0.6506040096282959,0.72156862745098038,1,238,0,184,Original external row position,False
+0.10000000000000001,3000,2257,0.7523333333333333,0.60299225220411434,0.45390611886978149,0.47524752475247523,1,123,0,68,Original external row position,False
+0.14999999999999999,4500,3561,0.79133333333333333,0.65471594043022618,0.33034640550613403,0.33695652173913038,1,730,0,574,Original external row position,False

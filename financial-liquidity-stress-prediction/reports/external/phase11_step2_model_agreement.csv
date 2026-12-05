@@ -1,0 +1,2 @@
+observations,both_non_stress,primary_only_stress,secondary_only_stress,both_stress,agreement_count,disagreement_count,agreement_rate,disagreement_rate,cohen_kappa,positive_jaccard_similarity,positive_agreement,negative_agreement,external_ground_truth_available
+30000,19596,1646,1168,7590,27186,2814,0.90620000000000001,0.093799999999999994,0.77669161104078155,0.72952710495963091,0.84361453817939314,0.93300957006141982,False

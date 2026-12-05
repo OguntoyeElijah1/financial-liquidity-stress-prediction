@@ -1,0 +1,13 @@
+claim_id,scientific_claim,evidence_status,supporting_basis
+C01,Within-dataset predictive discrimination,Established,Protected labeled holdout evaluation
+C02,Recall-oriented classification effectiveness,Established within the supplied dataset,Frozen threshold holdout assessment
+C03,Contribution of engineered representations,Established within fitted models,Robustness and SHAP assessments
+C04,External prediction generation,Completed,Verified external prediction files
+C05,External prediction distribution stability,Limited descriptive shift,Prediction PSI and KS assessments
+C06,External predictive accuracy,Not established,External target labels unavailable
+C07,Source-level leakage safety,Unverified,Target construction and temporal concerns
+C08,Financial measurement validity,Partially mitigated,Conservative feature architecture
+C09,Customer-level independence,Unverified,Underlying customer grouping unavailable
+C10,Chronological forecasting validity,Unverified,Exact temporal cutoff unavailable
+C11,Causal financial relationships,Not established,Predictive and attribution-based analysis
+C12,Operational deployment readiness,Not established,"Prospective, fairness and operational validation required"

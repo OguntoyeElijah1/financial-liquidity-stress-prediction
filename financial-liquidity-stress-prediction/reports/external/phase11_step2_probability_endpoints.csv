@@ -1,0 +1,3 @@
+experiment_id,raw_exact_zero,raw_exact_one,final_exact_zero,final_exact_one,final_exact_one_rate,calibration_changed_probabilities,mean_absolute_calibration_change,maximum_absolute_calibration_change,certainty_of_future_outcome_established
+ROB_C_R1,0,0,0,0,0,0,0,0,False
+ROB_D_R1,0,0,0,163,0.0054333333333333334,30000,0.012500479405024339,0.074430088564387042,False

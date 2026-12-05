@@ -1,0 +1,7 @@
+research_stage,stage_name,principal_objective,required_evidence,recommendation_reference,implementation_status
+1,Source-data verification,Resolve financial measurement and target-construction concerns.,Verified financial definitions and prediction-time feature availability.,REC01; REC02; REC03,Future assessment required
+2,Independent validation,Establish customer-level and chronological generalization.,"Group-aware, temporal and independent labeled evaluation.",REC04; REC05; REC06,Future assessment required
+3,Predictive refinement,"Improve financial representations, calibration and decision policies.",Independently validated comparative performance.,REC07; REC08; REC09; REC14,Future assessment required
+4,Responsible financial assessment,"Evaluate fairness, privacy, intervention costs and customer welfare.","Documented ethical, governance and financial impact assessments.",REC09; REC10; REC11,Future assessment required
+5,Prospective evaluation,Establish practical forecasting reliability.,Independently observed future financial outcomes.,REC12,Future assessment required
+6,Controlled deployment consideration,Assess operational suitability and reproducibility.,"Governance approval, monitoring and meaningful human oversight.",REC11; REC12; REC13,Future assessment required
